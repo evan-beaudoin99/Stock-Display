@@ -8,4 +8,4 @@
 
 # Project
 
-![Alt text](path/to/output.jpg)
+![Alt text](images/IMG_4821.png)
